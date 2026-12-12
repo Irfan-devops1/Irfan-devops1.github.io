@@ -118,19 +118,6 @@
       text-decoration: none;
     }
 
-    .cv-button {
-      color: #b7bdd2 !important;
-      font-size: 14px;
-      font-weight: normal;
-      white-space: nowrap;
-      transition: 0.3s;
-    }
-
-    .cv-button:hover {
-      color: #a991ff !important;
-      text-decoration: none;
-    }
-
     /* HERO */
 
     .hero {
@@ -147,23 +134,55 @@
       animation: fadeUp 1s ease;
     }
 
+    /* PROFILE PHOTO */
+
     .profile-wrapper {
-      width: 180px;
-      height: 180px;
+      width: 220px;
+      height: 220px;
       padding: 5px;
       margin: 0 auto 25px;
       border-radius: 50%;
       background: linear-gradient(135deg, #8b5cf6, #22d3ee, #a855f7);
-      box-shadow: 0 0 35px rgba(139, 92, 246, 0.35);
+      box-shadow: 0 0 40px rgba(139, 92, 246, 0.40);
     }
 
     .profile-photo {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center;
       border-radius: 50%;
       border: 4px solid #101426;
     }
+
+    /*  BADGE */
+
+    .availability-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  border-radius: 30px;
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.5);
+  color: #4ade80;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  text-shadow: 0 0 8px rgba(74, 222, 128, 0.25);
+}
+
+.availability-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 10px #4ade80;
+  flex-shrink: 0;
+}
 
     .availability {
       display: inline-block;
@@ -323,6 +342,49 @@
       margin-bottom: 0;
     }
 
+    /* ARCHITECTURE */
+
+    .architecture-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .architecture-card {
+      display: flex;
+      flex-direction: column;
+      min-height: 230px;
+    }
+
+    .architecture-card h3 {
+      color: #ffffff;
+      font-size: 19px;
+      margin-bottom: 12px;
+    }
+
+    .architecture-card p {
+      color: #aab3ca;
+      font-size: 14px;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+
+    .architecture-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .architecture-tags span {
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      color: #c4b5fd;
+      background: rgba(139,92,246,0.12);
+      border: 1px solid rgba(139,92,246,0.25);
+    }
+
     /* SKILLS */
 
     .skills-grid {
@@ -477,18 +539,19 @@
         font-size: 13px;
       }
 
-      .cv-button {
-        padding: 7px 11px;
-      }
-
       .hero {
         padding: 65px 15px;
         min-height: auto;
       }
 
       .profile-wrapper {
-        width: 150px;
-        height: 150px;
+        width: 180px;
+        height: 180px;
+      }
+
+      .availability-badge {
+        font-size: 11px;
+        padding: 7px 13px;
       }
 
       .hero h2 {
@@ -501,7 +564,8 @@
         margin-top: 0;
       }
 
-      .projects-grid {
+      .projects-grid,
+      .architecture-grid {
         grid-template-columns: 1fr;
       }
 
@@ -550,17 +614,10 @@
       <div class="nav-links">
         <a href="#home">Home</a>
         <a href="#about">About</a>
+        <a href="#architecture">Architecture</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
-
-        <a
-          href="Irfan_Ahmad_DevOps_Engineer.pdf"
-          class="cv-button"
-          download
-        >
-          Download CV ↓
-        </a>
       </div>
 
     </div>
@@ -573,6 +630,11 @@
     <header class="hero" id="home">
 
       <div class="hero-content">
+
+        <div class="availability-badge">
+          <span class="availability-dot"></span>
+          Open to DevOps & Cloud Engineering Opportunities
+        </div>
 
         <div class="profile-wrapper">
           <img
@@ -635,22 +697,20 @@
 
     <div class="stats">
 
-  <div class="stat-card">
-    <h3>3</h3>
-    <p>Years DevOps Experience</p>
-  </div>
+      <div class="stat-card">
+        <h3>3+</h3>
+        <p>Years DevOps Experience</p>
+      </div>
 
-  <div class="stat-card">
-    <h3>11+</h3>
-    <p>Years Overall IT Experience</p>
-  </div>
+      <div class="stat-card">
+        <h3>11+</h3>
+        <p>Years Overall IT Experience</p>
+      </div>
 
-  <div class="stat-card">
-    <h3>7</h3>
-    <p>Featured Projects</p>
-  </div>
-
-</div>
+      <div class="stat-card">
+        <h3>7</h3>
+        <p>Featured Projects</p>
+      </div>
 
     </div>
 
@@ -685,6 +745,129 @@
           Passionate about building reliable, scalable and secure
           cloud infrastructure and automating deployment workflows.
         </p>
+
+      </div>
+
+    </section>
+
+    <!-- ARCHITECTURE -->
+
+    <section id="architecture">
+
+      <div class="section-heading">
+        <h2>Project <span>Architecture</span></h2>
+        <p>Explore my cloud infrastructure and DevOps project designs</p>
+      </div>
+
+      <div class="architecture-grid">
+
+        <div class="glass-card architecture-card">
+
+          <h3>ShopSphere – Microservices DevSecOps</h3>
+
+          <p>
+            Three-tier microservices application with CI/CD,
+            containerization, Kubernetes deployment and DevSecOps
+            security practices.
+          </p>
+
+          <div class="architecture-tags">
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>Jenkins</span>
+            <span>DevSecOps</span>
+          </div>
+
+          <a
+            href="https://github.com/Irfan-devops1/ShopSphere-Three-Tier-DevSecOps-Project"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Explore Architecture →
+          </a>
+
+        </div>
+
+        <div class="glass-card architecture-card">
+
+          <h3>AWS EKS – Three-Tier Robot Shop</h3>
+
+          <p>
+            AWS EKS-based application deployment using Kubernetes,
+            cloud infrastructure automation and monitoring.
+          </p>
+
+          <div class="architecture-tags">
+            <span>AWS</span>
+            <span>EKS</span>
+            <span>Kubernetes</span>
+            <span>Terraform</span>
+          </div>
+
+          <a
+            href="https://github.com/Irfan-devops1/aws-eks-three-tier-robot-shop"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Explore Architecture →
+          </a>
+
+        </div>
+
+        <div class="glass-card architecture-card">
+
+          <h3>Terraform – AWS Infrastructure Automation</h3>
+
+          <p>
+            Automated AWS EC2 infrastructure and application
+            deployment using Terraform Infrastructure as Code.
+          </p>
+
+          <div class="architecture-tags">
+            <span>AWS</span>
+            <span>Terraform</span>
+            <span>EC2</span>
+            <span>IaC</span>
+          </div>
+
+          <a
+            href="https://github.com/Irfan-devops1/terraform-provisioners-project"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Explore Architecture →
+          </a>
+
+        </div>
+
+        <div class="glass-card architecture-card">
+
+          <h3>ClusterShift – Kubernetes Migration</h3>
+
+          <p>
+            Kubernetes migration automation project focused on
+            simplifying cluster migration and deployment workflows.
+          </p>
+
+          <div class="architecture-tags">
+            <span>Kubernetes</span>
+            <span>Automation</span>
+            <span>Migration</span>
+          </div>
+
+          <a
+            href="https://github.com/Irfan-devops1/ClusterShift-Kubernetes-Migration-Automation"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Explore Architecture →
+          </a>
+
+        </div>
 
       </div>
 
@@ -737,8 +920,6 @@
 
       <div class="projects-grid">
 
-        <!-- PROJECT 1 -->
-
         <div class="glass-card project-card">
           <div class="project-number">PROJECT 01</div>
 
@@ -760,8 +941,6 @@
           </a>
         </div>
 
-        <!-- PROJECT 2 -->
-
         <div class="glass-card project-card">
           <div class="project-number">PROJECT 02</div>
 
@@ -781,8 +960,6 @@
             View Repository →
           </a>
         </div>
-
-        <!-- PROJECT 3 -->
 
         <div class="glass-card project-card">
           <div class="project-number">PROJECT 03</div>
@@ -804,8 +981,6 @@
           </a>
         </div>
 
-        <!-- PROJECT 4 -->
-
         <div class="glass-card project-card">
           <div class="project-number">PROJECT 04</div>
 
@@ -825,8 +1000,6 @@
             View Repository →
           </a>
         </div>
-
-        <!-- PROJECT 5 -->
 
         <div class="glass-card project-card">
           <div class="project-number">PROJECT 05</div>
@@ -849,8 +1022,6 @@
           </a>
         </div>
 
-        <!-- PROJECT 6 -->
-
         <div class="glass-card project-card">
           <div class="project-number">PROJECT 06</div>
 
@@ -871,8 +1042,6 @@
             View Repository →
           </a>
         </div>
-
-        <!-- PROJECT 7 -->
 
         <div class="glass-card project-card">
           <div class="project-number">PROJECT 07</div>
