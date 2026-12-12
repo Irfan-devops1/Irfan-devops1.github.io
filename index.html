@@ -426,7 +426,7 @@
       margin: 10px 0 20px;
     }
 
-    /* CONTACT */
+    /* GET IN TOUCH */
 
     .contact-card {
       text-align: center;
@@ -442,6 +442,52 @@
       justify-content: center;
       gap: 14px;
       flex-wrap: wrap;
+    }
+
+    /* CONTACT DETAILS */
+
+    .contact-details-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .contact-detail-card {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      min-height: 105px;
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      background: rgba(139,92,246,0.16);
+      border: 1px solid rgba(139,92,246,0.35);
+      color: #c4b5fd;
+      font-size: 22px;
+    }
+
+    .contact-detail-info h3 {
+      color: #ffffff;
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+
+    .contact-detail-info a {
+      color: #aab3ca;
+      font-size: 14px;
+      overflow-wrap: anywhere;
+      transition: 0.3s;
+    }
+
+    .contact-detail-info a:hover {
+      color: #a78bfa;
     }
 
     /* FOOTER */
@@ -473,6 +519,10 @@
     @media (max-width: 800px) {
       .skills-grid {
         grid-template-columns: repeat(3, 1fr);
+      }
+
+      .contact-details-grid {
+        grid-template-columns: 1fr;
       }
     }
 
@@ -532,6 +582,11 @@
         padding: 21px;
       }
 
+      .contact-detail-card {
+        gap: 13px;
+        padding: 18px;
+      }
+
       section {
         margin-bottom: 65px;
       }
@@ -566,8 +621,8 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-        <a href="Irfan_Ahmad_DevOps_Engineer.pdf" download>Download CV</a>
+        <a href="#contact">Get In Touch</a>
+        <a href="#contact-details">Contact Details</a>
       </div>
     </div>
   </nav>
@@ -892,20 +947,21 @@
 
     </section>
 
-    <!-- CONTACT -->
+    <!-- GET IN TOUCH -->
 
     <section id="contact">
 
       <div class="section-heading">
-        <h2>Let's <span>Connect</span></h2>
-        <p>Feel free to explore my work and professional profile</p>
+        <h2>Get In <span>Touch</span></h2>
+        <p>Let's discuss DevOps, Cloud Engineering and professional opportunities</p>
       </div>
 
       <div class="glass-card contact-card">
-        <h3>Connect With Me</h3>
+        <h3>Let's Discuss Opportunities</h3>
         <p>
           Interested in DevOps, Cloud Infrastructure,
           Kubernetes, CI/CD and automation opportunities.
+          Feel free to explore my professional profiles.
         </p>
 
         <div class="contact-buttons">
@@ -925,6 +981,92 @@
           >LinkedIn Profile</a>
 
         </div>
+      </div>
+    </section>
+
+    <!-- CONTACT DETAILS -->
+
+    <section id="contact-details">
+
+      <div class="section-heading">
+        <h2>Contact <span>Details</span></h2>
+        <p>Connect with me through the following channels</p>
+      </div>
+
+      <div class="contact-details-grid">
+
+        <!-- EMAIL -->
+
+        <div class="glass-card contact-detail-card">
+          <div class="contact-icon">✉</div>
+          <div class="contact-detail-info">
+            <h3>Email Address</h3>
+            <a href="mailto:irfanhmd448@gmail.com">
+              irfanhmd448@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <!-- PHONE -->
+
+        <div class="glass-card contact-detail-card">
+          <div class="contact-icon">☎</div>
+          <div class="contact-detail-info">
+            <h3>Phone Number</h3>
+            <a href="tel:+919596400375">
+              +91-9596400375
+            </a>
+          </div>
+        </div>
+
+        <!-- WHATSAPP -->
+
+        <div class="glass-card contact-detail-card">
+          <div class="contact-icon">☏</div>
+          <div class="contact-detail-info">
+            <h3>WhatsApp</h3>
+            <a
+              href="https://wa.me/919596400375"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              +91-9596400375
+            </a>
+          </div>
+        </div>
+
+        <!-- LINKEDIN -->
+
+        <div class="glass-card contact-detail-card">
+          <div class="contact-icon">in</div>
+          <div class="contact-detail-info">
+            <h3>LinkedIn Profile</h3>
+            <a
+              href="https://www.linkedin.com/in/irfan-ahmad-1b52098b/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View My LinkedIn Profile
+            </a>
+          </div>
+        </div>
+
+        <!-- GITHUB -->
+
+        <div class="glass-card contact-detail-card">
+          <div class="contact-icon">⌘</div>
+          <div class="contact-detail-info">
+            <h3>GitHub Profile</h3>
+            <a
+              href="https://github.com/Irfan-devops1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              github.com/Irfan-devops1
+            </a>
+          </div>
+        </div>
+
       </div>
     </section>
 
